@@ -241,11 +241,6 @@ A weekly workflow runs `copier update` and opens a pull request when the templat
 `README.md`, `src/audiofc/` and `tests/audiofc/` are never overwritten by an update.
 
 ## Citation
-
-If you use AudioFC, please cite the AudioFC v1.0 release:
-
-Liquid AI, "AudioFC: Evaluating function calling from speech", Liquid AI Blog, December 2026. <https://www.liquid.ai/blog/audio-fc-v1.0>
-
 ```bibtex
 @article{liquidAI2026AudioFC,
   author = {Liquid AI},
