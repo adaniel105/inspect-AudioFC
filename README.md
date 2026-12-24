@@ -107,8 +107,13 @@ See `uv run inspect eval --help` for all available options.
 ## Dataset
 
 AudioFC v1.0 (`LiquidAI/audio-fc`, config `v1.0`, split `test`) has 1,000 English
-scenarios across 8 task types and 6 domains. The task pins dataset revision
-`960a9181620488a1770e61376643aef218ee9f41`.
+scenarios across 8 task types and 6 domains. The test split is read from
+[LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc) at commit
+[`960a918`](https://huggingface.co/datasets/LiquidAI/audio-fc/tree/960a9181620488a1770e61376643aef218ee9f41)
+(`960a9181620488a1770e61376643aef218ee9f41`). `DATASET_REVISION` in
+`src/audiofc/dataset.py` passes that revision to Hugging Face `load_dataset`;
+the same revision keys the local cache and appears in task and sample metadata.
+The dataset itself is not vendored in this repository.
 
 Every scenario has preset candidate-tool sets of 5, 10, 15, and 20 tools.
 The default `candidate_count=20` matches the leaderboard protocol. Each sample

@@ -18,8 +18,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/adaniel105/audiofc"
-Issues = "https://github.com/adaniel105/audiofc/issues"
+Repository = "https://github.com/adaniel105/inspect-AudioFC"
+Issues = "https://github.com/adaniel105/inspect-AudioFC/issues"
 
 # Registers the package so `inspect eval audiofc/<task>` finds its tasks.
 [project.entry-points.inspect_ai]
