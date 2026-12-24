@@ -1,0 +1,10 @@
+title: "AudioFC"
+description: |
+  A benchmark for evaluating function calling from speech using native audio.
+group: Multimodal
+contributors:
+  - adaniel105
+version: "1-A"
+tasks:
+  - name: audiofc
+    dataset_samples: 1000

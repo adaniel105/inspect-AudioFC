@@ -1,0 +1,15 @@
+# This file is auto-generated and updated by Copier; do not edit by hand.
+# Run `copier update` to pull in template changes.
+_commit: v2.0.0
+_src_path: gh:Generality-Labs/inspect-evals-template
+author_email: dakinola18@gmail.com
+author_name: adaniel105
+eval_description: A benchmark for evaluation function calling from speech
+eval_name: audiofc
+github_owner: adaniel105
+github_username: adaniel105
+include_examples: false
+layout: single-eval
+license: MIT
+python_version: '3.12'
+use_template_update: true
